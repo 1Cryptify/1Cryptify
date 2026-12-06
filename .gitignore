@@ -3,4 +3,6 @@ review-*.html
 build-review.js
 chrome-profile/
 *.png
+probe.html
+*-qc.html
 

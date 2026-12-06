@@ -3,19 +3,19 @@
 ## Ce que je fais
 
 <p>
-<img src="https://raw.githubusercontent.com/1Cryptify/1Cryptify/main/assets/icon-ai.svg" width="20" height="20" alt="">&nbsp;&nbsp;<b>Conseil IA</b><br>
+<img src="https://raw.githubusercontent.com/1Cryptify/1Cryptify/main/assets/icon-ai.svg" width="18" height="18" alt="">&nbsp;&nbsp;<b>Conseil IA</b><br>
 <sub>Décider où l'IA crée de la valeur, puis la rendre exploitable en production.</sub><br>
 <sub>Cadrage des cas d'usage &middot; RAG et agents métier &middot; Évaluation et coûts &middot; Gouvernance des données</sub>
 </p>
 
 <p>
-<img src="https://raw.githubusercontent.com/1Cryptify/1Cryptify/main/assets/icon-security.svg" width="20" height="20" alt="">&nbsp;&nbsp;<b>Cybersécurité</b><br>
+<img src="https://raw.githubusercontent.com/1Cryptify/1Cryptify/main/assets/icon-security.svg" width="18" height="18" alt="">&nbsp;&nbsp;<b>Cybersécurité</b><br>
 <sub>Réduire la surface d'attaque avant qu'elle ne devienne un incident.</sub><br>
 <sub>Threat modeling &middot; Revue d'architecture &middot; Sécurisation des API et des secrets &middot; Remédiation</sub>
 </p>
 
 <p>
-<img src="https://raw.githubusercontent.com/1Cryptify/1Cryptify/main/assets/icon-devops.svg" width="20" height="20" alt="">&nbsp;&nbsp;<b>DevOps</b><br>
+<img src="https://raw.githubusercontent.com/1Cryptify/1Cryptify/main/assets/icon-devops.svg" width="18" height="18" alt="">&nbsp;&nbsp;<b>DevOps</b><br>
 <sub>Livrer plus vite sans sacrifier la fiabilité ni la traçabilité.</sub><br>
 <sub>CI/CD et GitOps &middot; Infrastructure as code &middot; Kubernetes &middot; Observabilité et reprise après sinistre</sub>
 </p>
