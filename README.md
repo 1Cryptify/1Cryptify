@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/1Cryptify/1Cryptify/main/assets/hero-dark.svg">
-  <img src="https://raw.githubusercontent.com/1Cryptify/1Cryptify/main/assets/hero-light.svg" alt="FOMEKOUO Austin Douglas — Consultant IA, cybersécurité et DevOps" width="100%">
+  <img src="https://raw.githubusercontent.com/1Cryptify/1Cryptify/main/assets/hero-light.svg" alt="FOMEKOUO Austin Douglas — Consultant IA, cybersécurité et DevOps">
 </picture>
 
 ## Ce que je fais
@@ -26,25 +26,25 @@
 ## Stack
 
 <b>IA &amp; Data</b><br>
-<img src="https://cdn.simpleicons.org/python/3776AB" width="22" height="22" alt="Python" title="Python">&nbsp;
-<img src="https://cdn.simpleicons.org/typescript/3178C6" width="22" height="22" alt="TypeScript" title="TypeScript">&nbsp;
-<img src="https://cdn.simpleicons.org/fastapi/009688" width="22" height="22" alt="FastAPI" title="FastAPI">&nbsp;
-<img src="https://cdn.simpleicons.org/postgresql/4169E1" width="22" height="22" alt="PostgreSQL" title="PostgreSQL">&nbsp;
-<img src="https://cdn.simpleicons.org/redis/DC382C" width="22" height="22" alt="Redis" title="Redis">
+<img src="https://cdn.simpleicons.org/python/3776AB" width="24" height="24" alt="Python" title="Python">&nbsp;
+<img src="https://cdn.simpleicons.org/typescript/3178C6" width="24" height="24" alt="TypeScript" title="TypeScript">&nbsp;
+<img src="https://cdn.simpleicons.org/fastapi/009688" width="24" height="24" alt="FastAPI" title="FastAPI">&nbsp;
+<img src="https://cdn.simpleicons.org/postgresql/4169E1" width="24" height="24" alt="PostgreSQL" title="PostgreSQL">&nbsp;
+<img src="https://cdn.simpleicons.org/redis/DC382C" width="24" height="24" alt="Redis" title="Redis">
 
 <b>Cloud &amp; Platform</b><br>
-<img src="https://cdn.simpleicons.org/docker/2496ED" width="22" height="22" alt="Docker" title="Docker">&nbsp;
-<img src="https://cdn.simpleicons.org/kubernetes/326CE5" width="22" height="22" alt="Kubernetes" title="Kubernetes">&nbsp;
-<img src="https://cdn.simpleicons.org/terraform/7B42BC" width="22" height="22" alt="Terraform" title="Terraform">&nbsp;
-<img src="https://cdn.simpleicons.org/githubactions/2088FF" width="22" height="22" alt="GitHub Actions" title="GitHub Actions">&nbsp;
-<img src="https://cdn.simpleicons.org/ansible/EE0000" width="22" height="22" alt="Ansible" title="Ansible">&nbsp;
-<img src="https://cdn.simpleicons.org/linux/D9A400" width="22" height="22" alt="Linux" title="Linux">
+<img src="https://cdn.simpleicons.org/docker/2496ED" width="24" height="24" alt="Docker" title="Docker">&nbsp;
+<img src="https://cdn.simpleicons.org/kubernetes/326CE5" width="24" height="24" alt="Kubernetes" title="Kubernetes">&nbsp;
+<img src="https://cdn.simpleicons.org/terraform/7B42BC" width="24" height="24" alt="Terraform" title="Terraform">&nbsp;
+<img src="https://cdn.simpleicons.org/githubactions/2088FF" width="24" height="24" alt="GitHub Actions" title="GitHub Actions">&nbsp;
+<img src="https://cdn.simpleicons.org/ansible/EE0000" width="24" height="24" alt="Ansible" title="Ansible">&nbsp;
+<img src="https://cdn.simpleicons.org/linux/D9A400" width="24" height="24" alt="Linux" title="Linux">
 
 <b>Sécurité</b><br>
-<img src="https://cdn.simpleicons.org/vault/C9A227" width="22" height="22" alt="HashiCorp Vault" title="HashiCorp Vault">&nbsp;
-<img src="https://cdn.simpleicons.org/wireshark/1679A7" width="22" height="22" alt="Wireshark" title="Wireshark">&nbsp;
-<img src="https://cdn.simpleicons.org/burpsuite/FF6633" width="22" height="22" alt="Burp Suite" title="Burp Suite">&nbsp;
-<img src="https://cdn.simpleicons.org/git/F05032" width="22" height="22" alt="Git" title="Git">
+<img src="https://cdn.simpleicons.org/vault/C9A227" width="24" height="24" alt="HashiCorp Vault" title="HashiCorp Vault">&nbsp;
+<img src="https://cdn.simpleicons.org/wireshark/1679A7" width="24" height="24" alt="Wireshark" title="Wireshark">&nbsp;
+<img src="https://cdn.simpleicons.org/burpsuite/FF6633" width="24" height="24" alt="Burp Suite" title="Burp Suite">&nbsp;
+<img src="https://cdn.simpleicons.org/git/F05032" width="24" height="24" alt="Git" title="Git">
 
 <sub>Également : OWASP Top 10 &middot; Bash &middot; Nginx &middot; Grafana &middot; Prometheus &middot; Supabase</sub>
 
