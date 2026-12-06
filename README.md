@@ -1,7 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/1Cryptify/1Cryptify/main/assets/hero-dark.svg">
-  <img src="https://raw.githubusercontent.com/1Cryptify/1Cryptify/main/assets/hero-light.svg" alt="FOMEKOUO Austin Douglas — Consultant IA, cybersécurité et DevOps">
-</picture>
+<img src="https://raw.githubusercontent.com/1Cryptify/1Cryptify/main/assets/hero.svg" alt="Consultant et ingénieur — je construis des systèmes qui tiennent en production">
 
 ## Ce que je fais
 

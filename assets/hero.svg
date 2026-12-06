@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320" role="img" aria-label="Consultant et ingénieur — je construis des systèmes d'IA sécurisés qui tiennent en production">
+  <defs>
+    <style>
+      .card   { fill: #0A0F17; }
+      @media (prefers-color-scheme: dark) {
+        .card { fill: #10161F; }
+      }
+      .t-mono { font-family: "SFMono-Regular", ui-monospace, Consolas, "Liberation Mono", Menlo, monospace; }
+      .t-sans { font-family: ui-sans-serif, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+    </style>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#5B8CFF" stroke-opacity="0.055" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="gridFade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0.3" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="1"/>
+    </linearGradient>
+    <mask id="gridMask">
+      <rect width="1000" height="320" fill="url(#gridFade)"/>
+    </mask>
+
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5B8CFF"/>
+      <stop offset="1" stop-color="#5B8CFF" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="core" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#5B8CFF" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#5B8CFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect class="card" x="0.5" y="0.5" width="999" height="319" rx="18"/>
+  <rect x="0.5" y="0.5" width="999" height="319" rx="18" fill="url(#grid)" mask="url(#gridMask)"/>
+  <rect x="0.5" y="0.5" width="999" height="319" rx="18" fill="none" stroke="#25313F" stroke-width="1"/>
+
+  <!-- Bloc éditorial -->
+  <g>
+    <rect x="56" y="74" width="22" height="2" fill="#5B8CFF"/>
+    <text class="t-mono" x="90" y="79" fill="#7C93B0" font-size="13" font-weight="500" letter-spacing="3">CONSULTANT &amp; INGÉNIEUR</text>
+
+    <text class="t-sans" x="54" y="146" fill="#F3F7FC" font-size="40" font-weight="600" letter-spacing="-0.8">Je construis des systèmes</text>
+    <text class="t-sans" x="54" y="192" fill="#F3F7FC" font-size="40" font-weight="600" letter-spacing="-0.8">qui tiennent en production.</text>
+
+    <rect x="56" y="218" width="64" height="2" fill="url(#rule)"/>
+
+    <circle cx="62" cy="262" r="4" fill="#3FB950">
+      <animate attributeName="opacity" values="1;0.3;1" dur="3.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="62" cy="262" r="4" fill="none" stroke="#3FB950" stroke-width="1">
+      <animate attributeName="r" values="4;11" dur="3.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.6;0" dur="3.2s" repeatCount="indefinite"/>
+    </circle>
+    <text class="t-mono" x="80" y="267" fill="#93A6BE" font-size="14" letter-spacing="0.3">Disponible pour missions de conseil</text>
+  </g>
+
+  <!-- Radar -->
+  <g>
+    <circle cx="800" cy="160" r="118" fill="none" stroke="#5B8CFF" stroke-opacity="0.14" stroke-width="1"/>
+    <circle cx="800" cy="160" r="82" fill="none" stroke="#5B8CFF" stroke-opacity="0.24" stroke-width="1"/>
+    <circle cx="800" cy="160" r="46" fill="none" stroke="#5B8CFF" stroke-opacity="0.38" stroke-width="1"/>
+    <circle cx="800" cy="160" r="46" fill="url(#core)"/>
+
+    <g>
+      <circle cx="800" cy="160" r="82" fill="none" stroke="#5B8CFF" stroke-width="1.6"
+              stroke-dasharray="46 470" stroke-linecap="round" opacity="0.9">
+        <animateTransform attributeName="transform" type="rotate" from="0 800 160" to="360 800 160" dur="14s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+    <g>
+      <circle cx="800" cy="160" r="118" fill="none" stroke="#5B8CFF" stroke-width="1.2"
+              stroke-dasharray="18 720" stroke-linecap="round" opacity="0.55">
+        <animateTransform attributeName="transform" type="rotate" from="360 800 160" to="0 800 160" dur="26s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <circle cx="800" cy="160" r="3.5" fill="#5B8CFF"/>
+
+    <circle cx="800" cy="78" r="3" fill="#5B8CFF" opacity="0.85">
+      <animate attributeName="opacity" values="0.85;0.15;0.85" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="882" cy="160" r="3" fill="#5B8CFF" opacity="0.85">
+      <animate attributeName="opacity" values="0.85;0.15;0.85" dur="4s" begin="1.3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="742" cy="218" r="3" fill="#5B8CFF" opacity="0.85">
+      <animate attributeName="opacity" values="0.85;0.15;0.85" dur="4s" begin="2.6s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+</svg>
