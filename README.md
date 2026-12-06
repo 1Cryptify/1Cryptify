@@ -1,106 +1,106 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/1Cryptify/1Cryptify/main/assets/hero-dark.svg">
+  <img src="https://raw.githubusercontent.com/1Cryptify/1Cryptify/main/assets/hero-light.svg" alt="FOMEKOUO Austin Douglas — Consultant IA, cybersécurité et DevOps" width="100%">
+</picture>
 
-# FOMEKOUO Austin Douglas
+<br>
 
-**Consultant IA · Expert Cybersécurité · Ingénieur DevOps**
-
-Je conçois, je sécurise et j'opère des systèmes qui passent de l'idée à la production —
-sans jamais mettre la sécurité au second plan.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-1cryptify-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/1cryptify)
-[![Email](https://img.shields.io/badge/Email-%C3%89crire-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:austindouglas562@gmail.com)
-[![Statut](https://img.shields.io/badge/Statut-Disponible%20pour%20mission-2ea043?style=flat-square)](#contact)
-
-</div>
-
----
-
-## Ce que je fais concrètement
+## Ce que je fais
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td valign="top" width="33%">
+<img src="https://raw.githubusercontent.com/1Cryptify/1Cryptify/main/assets/icon-ai.svg" width="26" height="26" alt="">
 
-### 🤖 Conseil IA
-Intégrer l'IA là où elle crée de la valeur réelle, pas là où c'est à la mode.
+**Conseil IA**
 
-- Cadrage & audit de cas d'usage
-- RAG, agents et assistants métier
-- Industrialisation (éval, coûts, observabilité)
-- Conformité & gestion des données
+<sub>Décider où l'IA crée de la valeur, puis la rendre exploitable en production.</sub>
 
+<sub>— Cadrage et priorisation des cas d'usage<br>— RAG, agents et assistants métier<br>— Évaluation, coûts et observabilité<br>— Gouvernance et protection des données</sub>
 </td>
-<td width="33%" valign="top">
+<td valign="top" width="33%">
+<img src="https://raw.githubusercontent.com/1Cryptify/1Cryptify/main/assets/icon-security.svg" width="26" height="26" alt="">
 
-### 🛡️ Cybersécurité
-Réduire la surface d'attaque avant qu'elle ne coûte cher.
+**Cybersécurité**
 
-- Threat modeling & revue d'architecture
-- Sécurisation d'API, d'applications et de secrets
-- Durcissement cloud & conteneurs
-- Réponse à incident, plan de remédiation
+<sub>Réduire la surface d'attaque avant qu'elle ne devienne un incident.</sub>
 
+<sub>— Threat modeling et revue d'architecture<br>— Sécurisation des API et des secrets<br>— Durcissement cloud et conteneurs<br>— Remédiation et réponse à incident</sub>
 </td>
-<td width="33%" valign="top">
+<td valign="top" width="33%">
+<img src="https://raw.githubusercontent.com/1Cryptify/1Cryptify/main/assets/icon-devops.svg" width="26" height="26" alt="">
 
-### ⚙️ DevOps / Platform
-Livrer plus vite **et** de façon fiable.
+**DevOps**
 
-- CI/CD, GitOps, Infrastructure as Code
-- Kubernetes, observabilité, SLO
-- Automatisation et réduction de la dette ops
-- Reprise après sinistre (DRP)
+<sub>Livrer plus vite sans sacrifier la fiabilité ni la traçabilité.</sub>
 
+<sub>— CI/CD, GitOps et infrastructure as code<br>— Kubernetes et environnements reproductibles<br>— Observabilité, SLO et gestion d'incident<br>— Automatisation et reprise après sinistre</sub>
 </td>
 </tr>
 </table>
 
----
-
 ## Stack
 
-**IA / Data**
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![OpenAI](https://img.shields.io/badge/LLM%20%2F%20RAG-412991?style=flat-square&logo=openai&logoColor=white)
-![Postgres](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+<table>
+<tr>
+<td width="22%"><b>IA &amp; Data</b></td>
+<td>
+<img src="https://cdn.simpleicons.org/python/3776AB" width="20" height="20" alt="Python" title="Python">&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/typescript/3178C6" width="20" height="20" alt="TypeScript" title="TypeScript">&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/fastapi/009688" width="20" height="20" alt="FastAPI" title="FastAPI">&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/postgresql/4169E1" width="20" height="20" alt="PostgreSQL" title="PostgreSQL">&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/redis/DC382C" width="20" height="20" alt="Redis" title="Redis">
+</td>
+</tr>
+<tr>
+<td><b>Cloud &amp; Platform</b></td>
+<td>
+<img src="https://cdn.simpleicons.org/docker/2496ED" width="20" height="20" alt="Docker" title="Docker">&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/kubernetes/326CE5" width="20" height="20" alt="Kubernetes" title="Kubernetes">&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/terraform/7B42BC" width="20" height="20" alt="Terraform" title="Terraform">&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/githubactions/2088FF" width="20" height="20" alt="GitHub Actions" title="GitHub Actions">&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/ansible/EE0000" width="20" height="20" alt="Ansible" title="Ansible">&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/linux/D9A400" width="20" height="20" alt="Linux" title="Linux">
+</td>
+</tr>
+<tr>
+<td><b>Sécurité</b></td>
+<td>
+<img src="https://cdn.simpleicons.org/owasp/7C8592" width="20" height="20" alt="OWASP" title="OWASP">&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/vault/C9A227" width="20" height="20" alt="HashiCorp Vault" title="HashiCorp Vault">&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/wireshark/1679A7" width="20" height="20" alt="Wireshark" title="Wireshark">&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/burpsuite/FF6633" width="20" height="20" alt="Burp Suite" title="Burp Suite">&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/git/F05032" width="20" height="20" alt="Git" title="Git">
+</td>
+</tr>
+</table>
 
-**Cloud / DevOps**
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+<sub>Également : Bash · Nginx · Grafana · Prometheus · Supabase</sub>
 
-**Sécurité**
-![OWASP](https://img.shields.io/badge/OWASP%20Top%2010-000000?style=flat-square&logo=owasp&logoColor=white)
-![Zero Trust](https://img.shields.io/badge/Zero%20Trust-4B5563?style=flat-square)
-![Secrets](https://img.shields.io/badge/Gestion%20des%20secrets-8B5CF6?style=flat-square&logo=vault&logoColor=white)
+## Travaux
 
----
+L'essentiel de mes missions se déroule sous accord de confidentialité. Les périmètres ci-dessous donnent une idée juste de mon terrain d'intervention ; détails et références partageables sur demande.
 
-## Projets à regarder
+| Domaine | Périmètre d'intervention | Statut |
+| :--- | :--- | :--- |
+| **Conseil IA** | Cadrage, prototype, mise en production et évaluation de systèmes fondés sur des LLM | `PRIVÉ` |
+| **Cybersécurité** | Threat modeling, revue d'architecture, sécurisation d'API et gestion des secrets | `PRIVÉ` |
+| **DevOps** | CI/CD, infrastructure as code, Kubernetes, observabilité et plan de reprise | `PRIVÉ` |
 
-| Projet | Ce que ça démontre |
-|---|---|
-| **[password-box](https://github.com/1Cryptify/password-box)** | Gestion de secrets en TypeScript — chiffrement, modèle de menace, zéro secret en clair |
-| **[DUOFLOW](https://github.com/1Cryptify/DUOFLOW)** | Clean architecture, sécurité par conception, CI/CD et documentation d'architecture (ADR) |
-| **[à compléter]** | [résultat mesurable : performance, coût, sécurité] |
+## Méthode
 
----
+**01** Cadrage — **02** Preuve de valeur — **03** Industrialisation — **04** Transfert
 
-## Certifications & formation
-
-- `[Certification]` — `[Organisme]`, `[Année]`
-- `[Certification]` — `[Organisme]`, `[Année]`
-
----
+Je ne livre pas une démonstration : je livre un système que votre équipe peut exploiter, auditer et faire évoluer sans moi.
 
 ## Contact
 
-Disponible pour des missions de conseil, d'audit ou d'accompagnement technique.
-Je réponds sous 24 h ouvrées.
+<div align="center">
 
-📧 **austindouglas562@gmail.com** · 💼 **[LinkedIn](https://www.linkedin.com/in/1cryptify)**
+<a href="mailto:austindouglas562@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="18" height="18" alt="Email"></a>&nbsp;&nbsp;<a href="mailto:austindouglas562@gmail.com">austindouglas562@gmail.com</a>
 
-<div align="center"><sub>FR · EN — « Dites-moi le problème, je m'occupe du reste. »</sub></div>
+<a href="https://www.linkedin.com/in/1cryptify"><img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="18" height="18" alt="LinkedIn"></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/1cryptify">linkedin.com/in/1cryptify</a>
+
+<sub>Disponible pour des missions de conseil, d'audit et d'accompagnement technique.<br>Réponse sous 24 h ouvrées.</sub>
+
+</div>
