@@ -3,8 +3,6 @@
   <img src="https://raw.githubusercontent.com/1Cryptify/1Cryptify/main/assets/hero-light.svg" alt="FOMEKOUO Austin Douglas — Consultant IA, cybersécurité et DevOps" width="100%">
 </picture>
 
-<br>
-
 ## Ce que je fais
 
 <table>
@@ -41,39 +39,27 @@
 
 ## Stack
 
-<table>
-<tr>
-<td width="22%"><b>IA &amp; Data</b></td>
-<td>
-<img src="https://cdn.simpleicons.org/python/3776AB" width="20" height="20" alt="Python" title="Python">&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/typescript/3178C6" width="20" height="20" alt="TypeScript" title="TypeScript">&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/fastapi/009688" width="20" height="20" alt="FastAPI" title="FastAPI">&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/postgresql/4169E1" width="20" height="20" alt="PostgreSQL" title="PostgreSQL">&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/redis/DC382C" width="20" height="20" alt="Redis" title="Redis">
-</td>
-</tr>
-<tr>
-<td><b>Cloud &amp; Platform</b></td>
-<td>
-<img src="https://cdn.simpleicons.org/docker/2496ED" width="20" height="20" alt="Docker" title="Docker">&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/kubernetes/326CE5" width="20" height="20" alt="Kubernetes" title="Kubernetes">&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/terraform/7B42BC" width="20" height="20" alt="Terraform" title="Terraform">&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/githubactions/2088FF" width="20" height="20" alt="GitHub Actions" title="GitHub Actions">&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/ansible/EE0000" width="20" height="20" alt="Ansible" title="Ansible">&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/linux/D9A400" width="20" height="20" alt="Linux" title="Linux">
-</td>
-</tr>
-<tr>
-<td><b>Sécurité</b></td>
-<td>
-<img src="https://cdn.simpleicons.org/owasp/7C8592" width="20" height="20" alt="OWASP" title="OWASP">&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/vault/C9A227" width="20" height="20" alt="HashiCorp Vault" title="HashiCorp Vault">&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/wireshark/1679A7" width="20" height="20" alt="Wireshark" title="Wireshark">&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/burpsuite/FF6633" width="20" height="20" alt="Burp Suite" title="Burp Suite">&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/git/F05032" width="20" height="20" alt="Git" title="Git">
-</td>
-</tr>
-</table>
+**IA &amp; Data**
+<img src="https://cdn.simpleicons.org/python/3776AB" width="22" height="22" alt="Python" title="Python">&nbsp;
+<img src="https://cdn.simpleicons.org/typescript/3178C6" width="22" height="22" alt="TypeScript" title="TypeScript">&nbsp;
+<img src="https://cdn.simpleicons.org/fastapi/009688" width="22" height="22" alt="FastAPI" title="FastAPI">&nbsp;
+<img src="https://cdn.simpleicons.org/postgresql/4169E1" width="22" height="22" alt="PostgreSQL" title="PostgreSQL">&nbsp;
+<img src="https://cdn.simpleicons.org/redis/DC382C" width="22" height="22" alt="Redis" title="Redis">
+
+**Cloud &amp; Platform**
+<img src="https://cdn.simpleicons.org/docker/2496ED" width="22" height="22" alt="Docker" title="Docker">&nbsp;
+<img src="https://cdn.simpleicons.org/kubernetes/326CE5" width="22" height="22" alt="Kubernetes" title="Kubernetes">&nbsp;
+<img src="https://cdn.simpleicons.org/terraform/7B42BC" width="22" height="22" alt="Terraform" title="Terraform">&nbsp;
+<img src="https://cdn.simpleicons.org/githubactions/2088FF" width="22" height="22" alt="GitHub Actions" title="GitHub Actions">&nbsp;
+<img src="https://cdn.simpleicons.org/ansible/EE0000" width="22" height="22" alt="Ansible" title="Ansible">&nbsp;
+<img src="https://cdn.simpleicons.org/linux/D9A400" width="22" height="22" alt="Linux" title="Linux">
+
+**Sécurité**
+<img src="https://cdn.simpleicons.org/owasp/7C8592" width="22" height="22" alt="OWASP" title="OWASP">&nbsp;
+<img src="https://cdn.simpleicons.org/vault/C9A227" width="22" height="22" alt="HashiCorp Vault" title="HashiCorp Vault">&nbsp;
+<img src="https://cdn.simpleicons.org/wireshark/1679A7" width="22" height="22" alt="Wireshark" title="Wireshark">&nbsp;
+<img src="https://cdn.simpleicons.org/burpsuite/FF6633" width="22" height="22" alt="Burp Suite" title="Burp Suite">&nbsp;
+<img src="https://cdn.simpleicons.org/git/F05032" width="22" height="22" alt="Git" title="Git">
 
 <sub>Également : Bash · Nginx · Grafana · Prometheus · Supabase</sub>
 
@@ -97,10 +83,10 @@ Je ne livre pas une démonstration : je livre un système que votre équipe peut
 
 <div align="center">
 
-<a href="mailto:austindouglas562@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="18" height="18" alt="Email"></a>&nbsp;&nbsp;<a href="mailto:austindouglas562@gmail.com">austindouglas562@gmail.com</a>
+<a href="mailto:austindouglas562@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="16" height="16" alt="Email">&nbsp;&nbsp;austindouglas562@gmail.com</a>
+&nbsp;&nbsp;·&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/1cryptify"><img src="https://raw.githubusercontent.com/1Cryptify/1Cryptify/main/assets/icon-linkedin.svg" width="16" height="16" alt="LinkedIn">&nbsp;&nbsp;linkedin.com/in/1cryptify</a>
 
-<a href="https://www.linkedin.com/in/1cryptify"><img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="18" height="18" alt="LinkedIn"></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/1cryptify">linkedin.com/in/1cryptify</a>
-
-<sub>Disponible pour des missions de conseil, d'audit et d'accompagnement technique.<br>Réponse sous 24 h ouvrées.</sub>
+<sub>Disponible pour des missions de conseil, d'audit et d'accompagnement technique — réponse sous 24 h ouvrées.</sub>
 
 </div>
