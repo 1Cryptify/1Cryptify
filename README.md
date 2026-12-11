@@ -5,7 +5,7 @@
 <p>
 <img src="https://raw.githubusercontent.com/1Cryptify/1Cryptify/main/assets/icon-ai.svg" width="18" height="18" alt="">&nbsp;&nbsp;<b>Conseil IA</b><br>
 <sub>Décider où l'IA crée de la valeur, puis la rendre exploitable en production.</sub><br>
-<sub>Cadrage des cas d'usage &middot; RAG et agents métier &middot; Évaluation et coûts &middot; Gouvernance des données</sub>
+<sub>Cadrage des cas d'usage &middot; RAG et agents métier &middot; Évaluation et coûts  &middot; Gouvernance des données</sub>
 </p>
 
 <p>
